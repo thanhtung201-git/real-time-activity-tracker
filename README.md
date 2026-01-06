@@ -128,6 +128,7 @@ Hệ thống được thiết kế theo hướng **fault-tolerant**:
 - Monitoring & alerting hệ thống
 
 ##  Cấu trúc thư mục dự án
+```text
 real_time_activity_tracker/
 │
 ├── ingestion_layer/ # Tầng thu thập dữ liệu
@@ -189,3 +190,4 @@ real_time_activity_tracker/
 ├── requirements.txt
 ├── .env
 └── README.md
+'''
