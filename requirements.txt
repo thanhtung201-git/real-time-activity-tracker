@@ -1,0 +1,8 @@
+pyspark-stubs
+kafka-python
+requests
+python-dotenv
+psycopg2-binary
+streamlit
+pandas
+pyspark

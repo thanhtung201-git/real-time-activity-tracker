@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual env
+.venv/
+.venv1/
+env/
+venv/
+
+# Spark / Kafka
+checkpoints/
+logs/
+
+# Local volume / docker
+vol/
+s3-github-event/
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
